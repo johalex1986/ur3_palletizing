@@ -1,0 +1,10 @@
+filas: 3
+columnas: 3
+capas: 1
+box_size_x: 0.06
+box_size_y: 0.06
+box_size_z: 0.04
+pallet_origin: [-0.20, 0.30, 0.15]
+approach_height: 0.10
+rotacion_alterna: false
+
